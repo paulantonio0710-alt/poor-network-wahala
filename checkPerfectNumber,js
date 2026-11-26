@@ -1,0 +1,14 @@
+function checkPerfectNumber(number){
+	let state = false;
+	let total = 0;
+	for(let factors = 1; factors < number; factors++){
+		if (number % factors == 0){
+			total += factors;
+		}
+	}
+	if(total == number){
+		state = true
+	}
+	return state;
+}
+console.log(checkPerfectNumber(32))
